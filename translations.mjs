@@ -2,10 +2,10 @@
 // its English, German and Macedonian translations, including accessible labels.
 export const translations = [
   ['Plus1 — Gjej lojtarë. Hyr në lojë.', 'Plus1 — Find players. Join the game.', 'Plus1 — Finde Mitspieler. Spiel mit.', 'Plus1 — Најди играчи. Вклучи се во играта.'],
-  ['Futboll, basketboll, volejboll, tenis e padel. Gjej lojtarë, organizo ndeshje dhe bëhu pjesë e komunitetit Plus1: mbi 2,500 përdorues, 250 qendra sportive, 3 shtete.',
-    'Football, basketball, volleyball, tennis and padel. Find players, organize matches and join the Plus1 community: over 2,500 users, 250 sports centers, 3 countries.',
-    'Fußball, Basketball, Volleyball, Tennis und Padel. Finde Mitspieler, organisiere Spiele und werde Teil der Plus1-Community: über 2.500 Nutzer, 250 Sportzentren, 3 Länder.',
-    'Фудбал, кошарка, одбојка, тенис и падел. Најди играчи, организирај натпревари и придружи се на заедницата Plus1: над 2.500 корисници, 250 спортски центри, 3 земји.'],
+  ['Futboll, basketboll, volejboll, tenis e padel. Gjej lojtarë, organizo ndeshje dhe bëhu pjesë e komunitetit Plus1: mbi 3,200 përdorues, 250 qendra sportive, 3 shtete.',
+    'Football, basketball, volleyball, tennis and padel. Find players, organize matches and join the Plus1 community: over 3,200 users, 250 sports centers, 3 countries.',
+    'Fußball, Basketball, Volleyball, Tennis und Padel. Finde Mitspieler, organisiere Spiele und werde Teil der Plus1-Community: über 3.200 Nutzer, 250 Sportzentren, 3 Länder.',
+    'Фудбал, кошарка, одбојка, тенис и падел. Најди играчи, организирај натпревари и придружи се на заедницата Plus1: над 3.200 корисници, 250 спортски центри, 3 земји.'],
   ['5 sporte. Një komunitet. Plus1.', '5 sports. One community. Plus1.', '5 Sportarten. Eine Community. Plus1.', '5 спортови. Една заедница. Plus1.'],
   ['Gjej lojtarë, bashkohu në ndeshje dhe organizo skuadrën tënde. Shkarko Plus1 për iPhone ose Android.',
     'Find players, join matches and organize your team. Download Plus1 for iPhone or Android.',

@@ -24,7 +24,7 @@ for (const { code, column, locale } of languages) {
     .replace('property="og:locale" content="sq_AL"', `property="og:locale" content="${locale}"`)
     .replace(' title="Shqip" aria-current="page"', ' title="Shqip"')
     .replace(new RegExp(`(hreflang="${code}" lang="${code}"[^>]*)(>)`), '$1 aria-current="page"$2');
-  if (code !== 'en') html = html.replace('<strong>2,500<span>', '<strong>2.500<span>');
+  if (code !== 'en') html = html.replace('<strong>3,200<span>', '<strong>3.200<span>');
   await mkdir(new URL(`${code}/`, root), { recursive: true });
   await writeFile(new URL(`${code}/index.html`, root), html);
 }
